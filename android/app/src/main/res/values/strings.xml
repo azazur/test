@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading">Downloading %1$s…</string>
+    <string name="download_failed">Could not download the file.</string>
+    <string name="no_app">No app on this phone can open this.</string>
+    <string name="offline_title">No connection</string>
+    <string name="offline_text">Could not reach the billing server. Check the internet connection and try again.</string>
+    <string name="retry">Try again</string>
+</resources>

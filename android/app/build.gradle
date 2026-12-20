@@ -1,0 +1,49 @@
+plugins { id "com.android.application" }
+
+// HBMS for Android: two apps from one code — Staff (the dashboard) and Customer (the portal).
+// Both only show https://billing.trust-hosting.com; every other link opens outside the app.
+android {
+    namespace "com.trusthosting.hbms"
+    compileSdk 35
+
+    defaultConfig {
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+        buildConfigField "String", "HOST", '"billing.trust-hosting.com"'
+    }
+
+    flavorDimensions "who"
+    productFlavors {
+        staff {
+            dimension "who"
+            applicationId "com.trusthosting.hbms.staff"
+            buildConfigField "String", "START_URL", '"https://billing.trust-hosting.com/staff/"'
+        }
+        customer {
+            dimension "who"
+            applicationId "com.trusthosting.hbms.portal"
+            buildConfigField "String", "START_URL", '"https://billing.trust-hosting.com/portal/"'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.1.0"
+}

@@ -29,6 +29,8 @@ import android.widget.ProgressBar;
 import android.widget.Toast;
 
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
+import androidx.webkit.WebSettingsCompat;
+import androidx.webkit.WebViewFeature;
 
 /**
  * HBMS in an app: shows billing.trust-hosting.com (Staff: /staff/, Customer: /portal/).
@@ -78,6 +80,11 @@ public class MainActivity extends Activity {
         s.setDisplayZoomControls(false);
         s.setUserAgentString(s.getUserAgentString() + " HBMS-Android/" + BuildConfig.VERSION_NAME);
         CookieManager.getInstance().setAcceptCookie(true);
+        // 1.1: "Sign in with fingerprint or face" — the phone's own fingerprint / face unlock (passkeys). The site
+        // lists this app in /.well-known/assetlinks.json, so passkeys made for billing.trust-hosting.com work here.
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_AUTHENTICATION)) {
+            WebSettingsCompat.setWebAuthenticationSupport(s, WebSettingsCompat.WEB_AUTHENTICATION_SUPPORT_FOR_APP);
+        }
 
         web.setWebViewClient(new Client());
         web.setWebChromeClient(new Chrome());

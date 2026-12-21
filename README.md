@@ -10,6 +10,8 @@ Two small Android apps that open the billing system at https://billing.trust-hos
 - Only `billing.trust-hosting.com` opens inside the app (https only). WhatsApp, email, phone and other sites open in their own apps.
 - Logins stay saved; pull down at the top of a page to reload; Back goes back a page.
 - Uploads work (payment proof, Excel import); PDFs, statements and Excel exports download to **Downloads**.
+- 1.1: **Sign in with fingerprint or face** (passkeys, the phone's own unlock). Needs a recent Android System WebView
+  and Google Play services; the site must serve `/.well-known/assetlinks.json` (HBMS v5.20 does).
 
 ## Build
 

@@ -9,8 +9,8 @@ android {
     defaultConfig {
         minSdk 24
         targetSdk 35
-        versionCode 2
-        versionName "1.1"
+        versionCode 3
+        versionName "1.2"
         buildConfigField "String", "HOST", '"billing.trust-hosting.com"'
     }
 
@@ -20,11 +20,13 @@ android {
             dimension "who"
             applicationId "com.trusthosting.hbms.staff"
             buildConfigField "String", "START_URL", '"https://billing.trust-hosting.com/staff/"'
+            buildConfigField "String", "AREA", '"staff"'
         }
         customer {
             dimension "who"
             applicationId "com.trusthosting.hbms.portal"
             buildConfigField "String", "START_URL", '"https://billing.trust-hosting.com/portal/"'
+            buildConfigField "String", "AREA", '"portal"'
         }
     }
 

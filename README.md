@@ -10,6 +10,9 @@ Two small Android apps that open the billing system at https://billing.trust-hos
 - Only `billing.trust-hosting.com` opens inside the app (https only). WhatsApp, email, phone and other sites open in their own apps.
 - Logins stay saved; pull down at the top of a page to reload; Back goes back a page.
 - Uploads work (payment proof, Excel import); PDFs, statements and Excel exports download to **Downloads**.
+- 1.2: **fingerprint / face like bKash / Nagad** — open the app, touch the (under-display) fingerprint sensor or look at
+  the phone, and you are in. Set it up when the app offers it right after a password sign-in (or on the site's
+  "Fingerprint / face" page). Needs Android 10+ with fingerprint or face unlock turned on.
 - 1.1: **Sign in with fingerprint or face** (passkeys, the phone's own unlock). Needs a recent Android System WebView
   and Google Play services; the site must serve `/.well-known/assetlinks.json` (HBMS v5.20 does).
 

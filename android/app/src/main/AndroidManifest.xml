@@ -3,6 +3,8 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 1.2: the phone's own fingerprint / face prompt (like bKash / Nagad) -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
     <!-- only Android 9 and older need this to save downloads in Downloads -->
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
 

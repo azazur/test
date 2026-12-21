@@ -6,4 +6,18 @@
     <string name="offline_title">No connection</string>
     <string name="offline_text">Could not reach the billing server. Check the internet connection and try again.</string>
     <string name="retry">Try again</string>
+    <string name="use_password">Use password</string>
+    <string name="touch_or_look">Touch the fingerprint sensor or look at the phone</string>
+    <string name="confirm_setup">Confirm with your fingerprint or face</string>
+    <string name="offer_title">Sign in with fingerprint or face?</string>
+    <string name="offer_text">Next time just open the app and touch the fingerprint sensor or look at the phone — no password or code.</string>
+    <string name="offer_yes">Yes, set it up</string>
+    <string name="offer_later">Not now</string>
+    <string name="offer_never">Don\'t ask again</string>
+    <string name="setup_done">Done. Next time just touch the sensor or look at the phone.</string>
+    <string name="setup_failed">Could not set it up: %1$s</string>
+    <string name="not_set_up">Fingerprint / face is not set up in this app yet. Sign in with your password once — the app will offer it.</string>
+    <string name="no_biometric">Turn on fingerprint or face unlock in the phone\'s Settings first.</string>
+    <string name="waiting">Opening…</string>
+    <string name="network_problem">Could not reach the billing server. Sign in with your password.</string>
 </resources>
